@@ -1,0 +1,1820 @@
+{
+  "schema_version": 1,
+  "method": "Numeric labels transcribed from named primary SEC filing statement tables; negative requests are explicitly designed contract checks. Author-built regression benchmark, not a blind external holdout.",
+  "cases": [
+    {
+      "id": "p01-ms24-RevenueFromCont-2022-06-30",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2021-07-01",
+        "end": "2022-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "198270000000",
+        "filed": "2024-07-30",
+        "accessions": [
+          "0000950170-24-087843"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "section": "Consolidated income statements",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p02-ms24-NetIncomeLoss-2022-06-30",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0000789019",
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "start": "2021-07-01",
+        "end": "2022-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "72738000000",
+        "filed": "2024-07-30",
+        "accessions": [
+          "0000950170-24-087843"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "section": "Consolidated income statements",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p03-ms24-EarningsPerShar-2022-06-30",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0000789019",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2021-07-01",
+        "end": "2022-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "9.65",
+        "filed": "2024-07-30",
+        "accessions": [
+          "0000950170-24-087843"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "section": "Consolidated income statements",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p04-ms24-RevenueFromCont-2023-06-30",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2022-07-01",
+        "end": "2023-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "211915000000",
+        "filed": "2024-07-30",
+        "accessions": [
+          "0000950170-24-087843"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "section": "Consolidated income statements",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p05-ms24-NetIncomeLoss-2023-06-30",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0000789019",
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "start": "2022-07-01",
+        "end": "2023-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "72361000000",
+        "filed": "2024-07-30",
+        "accessions": [
+          "0000950170-24-087843"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "section": "Consolidated income statements",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p06-ms24-EarningsPerShar-2023-06-30",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0000789019",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2022-07-01",
+        "end": "2023-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "9.68",
+        "filed": "2024-07-30",
+        "accessions": [
+          "0000950170-24-087843"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "section": "Consolidated income statements",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p07-ms24-RevenueFromCont-2024-06-30",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "245122000000",
+        "filed": "2024-07-30",
+        "accessions": [
+          "0000950170-24-087843"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "section": "Consolidated income statements",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p08-ms24-NetIncomeLoss-2024-06-30",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0000789019",
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "88136000000",
+        "filed": "2024-07-30",
+        "accessions": [
+          "0000950170-24-087843"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "section": "Consolidated income statements",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p09-ms24-EarningsPerShar-2024-06-30",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0000789019",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "11.80",
+        "filed": "2024-07-30",
+        "accessions": [
+          "0000950170-24-087843"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "section": "Consolidated income statements",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p10-goog24-RevenueFromCont-2022-12-31",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0001652044",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2022-01-01",
+        "end": "2022-12-31",
+        "as_of": "2025-02-05",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "282836000000",
+        "filed": "2025-02-05",
+        "accessions": [
+          "0001652044-25-000014"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+        "section": "Consolidated statements of income",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p11-goog24-OperatingIncome-2022-12-31",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0001652044",
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "start": "2022-01-01",
+        "end": "2022-12-31",
+        "as_of": "2025-02-05",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "74842000000",
+        "filed": "2025-02-05",
+        "accessions": [
+          "0001652044-25-000014"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+        "section": "Consolidated statements of income",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p12-goog24-NetIncomeLoss-2022-12-31",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0001652044",
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "start": "2022-01-01",
+        "end": "2022-12-31",
+        "as_of": "2025-02-05",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "59972000000",
+        "filed": "2025-02-05",
+        "accessions": [
+          "0001652044-25-000014"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+        "section": "Consolidated statements of income",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p13-goog24-RevenueFromCont-2023-12-31",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0001652044",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-01-01",
+        "end": "2023-12-31",
+        "as_of": "2025-02-05",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "307394000000",
+        "filed": "2025-02-05",
+        "accessions": [
+          "0001652044-25-000014"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+        "section": "Consolidated statements of income",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p14-goog24-OperatingIncome-2023-12-31",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0001652044",
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "start": "2023-01-01",
+        "end": "2023-12-31",
+        "as_of": "2025-02-05",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "84293000000",
+        "filed": "2025-02-05",
+        "accessions": [
+          "0001652044-25-000014"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+        "section": "Consolidated statements of income",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p15-goog24-NetIncomeLoss-2023-12-31",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0001652044",
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "start": "2023-01-01",
+        "end": "2023-12-31",
+        "as_of": "2025-02-05",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "73795000000",
+        "filed": "2025-02-05",
+        "accessions": [
+          "0001652044-25-000014"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+        "section": "Consolidated statements of income",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p16-goog24-RevenueFromCont-2024-12-31",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0001652044",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2024-01-01",
+        "end": "2024-12-31",
+        "as_of": "2025-02-05",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "350018000000",
+        "filed": "2025-02-05",
+        "accessions": [
+          "0001652044-25-000014"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+        "section": "Consolidated statements of income",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p17-goog24-OperatingIncome-2024-12-31",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0001652044",
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "start": "2024-01-01",
+        "end": "2024-12-31",
+        "as_of": "2025-02-05",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "112390000000",
+        "filed": "2025-02-05",
+        "accessions": [
+          "0001652044-25-000014"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+        "section": "Consolidated statements of income",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p18-goog24-NetIncomeLoss-2024-12-31",
+      "group": "annual_duration",
+      "query": {
+        "cik": "0001652044",
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "start": "2024-01-01",
+        "end": "2024-12-31",
+        "as_of": "2025-02-05",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "100118000000",
+        "filed": "2025-02-05",
+        "accessions": [
+          "0001652044-25-000014"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+        "section": "Consolidated statements of income",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p19-ms24-Assets-2023-06-30",
+      "group": "instant_balance",
+      "query": {
+        "cik": "0000789019",
+        "tag": "Assets",
+        "unit": "USD",
+        "start": null,
+        "end": "2023-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "411976000000",
+        "filed": "2024-07-30",
+        "accessions": [
+          "0000950170-24-087843"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "section": "Consolidated balance sheets",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p20-ms24-Assets-2024-06-30",
+      "group": "instant_balance",
+      "query": {
+        "cik": "0000789019",
+        "tag": "Assets",
+        "unit": "USD",
+        "start": null,
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "512163000000",
+        "filed": "2024-07-30",
+        "accessions": [
+          "0000950170-24-087843"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "section": "Consolidated balance sheets",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p21-goog24-Assets-2023-12-31",
+      "group": "instant_balance",
+      "query": {
+        "cik": "0001652044",
+        "tag": "Assets",
+        "unit": "USD",
+        "start": null,
+        "end": "2023-12-31",
+        "as_of": "2025-02-05",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "402392000000",
+        "filed": "2025-02-05",
+        "accessions": [
+          "0001652044-25-000014"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+        "section": "Consolidated balance sheets",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p22-goog24-Assets-2024-12-31",
+      "group": "instant_balance",
+      "query": {
+        "cik": "0001652044",
+        "tag": "Assets",
+        "unit": "USD",
+        "start": null,
+        "end": "2024-12-31",
+        "as_of": "2025-02-05",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "450256000000",
+        "filed": "2025-02-05",
+        "accessions": [
+          "0001652044-25-000014"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+        "section": "Consolidated balance sheets",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p23-aapl20-Assets-2019-09-28",
+      "group": "instant_balance",
+      "query": {
+        "cik": "0000320193",
+        "tag": "Assets",
+        "unit": "USD",
+        "start": null,
+        "end": "2019-09-28",
+        "as_of": "2020-10-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "338516000000",
+        "filed": "2020-10-30",
+        "accessions": [
+          "0000320193-20-000096"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+        "section": "Consolidated balance sheets",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p24-aapl20-Assets-2020-09-26",
+      "group": "instant_balance",
+      "query": {
+        "cik": "0000320193",
+        "tag": "Assets",
+        "unit": "USD",
+        "start": null,
+        "end": "2020-09-26",
+        "as_of": "2020-10-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "323888000000",
+        "filed": "2020-10-30",
+        "accessions": [
+          "0000320193-20-000096"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+        "section": "Consolidated balance sheets",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p25-msq2-Assets-2023-12-31",
+      "group": "instant_balance",
+      "query": {
+        "cik": "0000789019",
+        "tag": "Assets",
+        "unit": "USD",
+        "start": null,
+        "end": "2023-12-31",
+        "as_of": "2024-01-30",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "470558000000",
+        "filed": "2024-01-30",
+        "accessions": [
+          "0000950170-24-008814"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024008814/msft-20231231.htm",
+        "section": "Consolidated balance sheets",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p26-googq2-Assets-2024-06-30",
+      "group": "instant_balance",
+      "query": {
+        "cik": "0001652044",
+        "tag": "Assets",
+        "unit": "USD",
+        "start": null,
+        "end": "2024-06-30",
+        "as_of": "2024-07-24",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "414770000000",
+        "filed": "2024-07-24",
+        "accessions": [
+          "0001652044-24-000079"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000079/goog-20240630.htm",
+        "section": "Consolidated balance sheets",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p27-msq2-RevenueFromCont-2023-12-31",
+      "group": "quarter_vs_ytd",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-10-01",
+        "end": "2023-12-31",
+        "as_of": "2024-01-30",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "62020000000",
+        "filed": "2024-01-30",
+        "accessions": [
+          "0000950170-24-008814"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024008814/msft-20231231.htm",
+        "section": "Consolidated income statements, three-month column",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p28-msq2-RevenueFromCont-2023-12-31",
+      "group": "quarter_vs_ytd",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2023-12-31",
+        "as_of": "2024-01-30",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "118537000000",
+        "filed": "2024-01-30",
+        "accessions": [
+          "0000950170-24-008814"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024008814/msft-20231231.htm",
+        "section": "Consolidated income statements, six-month column",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p29-msq2-NetIncomeLoss-2023-12-31",
+      "group": "quarter_vs_ytd",
+      "query": {
+        "cik": "0000789019",
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "start": "2023-10-01",
+        "end": "2023-12-31",
+        "as_of": "2024-01-30",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "21870000000",
+        "filed": "2024-01-30",
+        "accessions": [
+          "0000950170-24-008814"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024008814/msft-20231231.htm",
+        "section": "Consolidated income statements, three-month column",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p30-msq2-NetIncomeLoss-2023-12-31",
+      "group": "quarter_vs_ytd",
+      "query": {
+        "cik": "0000789019",
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2023-12-31",
+        "as_of": "2024-01-30",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "44161000000",
+        "filed": "2024-01-30",
+        "accessions": [
+          "0000950170-24-008814"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024008814/msft-20231231.htm",
+        "section": "Consolidated income statements, six-month column",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p31-msq2-EarningsPerShar-2023-12-31",
+      "group": "quarter_vs_ytd",
+      "query": {
+        "cik": "0000789019",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2023-10-01",
+        "end": "2023-12-31",
+        "as_of": "2024-01-30",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "2.93",
+        "filed": "2024-01-30",
+        "accessions": [
+          "0000950170-24-008814"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024008814/msft-20231231.htm",
+        "section": "Consolidated income statements, three-month column",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p32-msq2-EarningsPerShar-2023-12-31",
+      "group": "quarter_vs_ytd",
+      "query": {
+        "cik": "0000789019",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2023-07-01",
+        "end": "2023-12-31",
+        "as_of": "2024-01-30",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "5.92",
+        "filed": "2024-01-30",
+        "accessions": [
+          "0000950170-24-008814"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024008814/msft-20231231.htm",
+        "section": "Consolidated income statements, six-month column",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p33-googq2-RevenueFromCont-2024-06-30",
+      "group": "quarter_vs_ytd",
+      "query": {
+        "cik": "0001652044",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2024-04-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-24",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "84742000000",
+        "filed": "2024-07-24",
+        "accessions": [
+          "0001652044-24-000079"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000079/goog-20240630.htm",
+        "section": "Consolidated statements of income, three-month column",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p34-googq2-RevenueFromCont-2024-06-30",
+      "group": "quarter_vs_ytd",
+      "query": {
+        "cik": "0001652044",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2024-01-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-24",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "165281000000",
+        "filed": "2024-07-24",
+        "accessions": [
+          "0001652044-24-000079"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000079/goog-20240630.htm",
+        "section": "Consolidated statements of income, six-month column",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p35-googq2-OperatingIncome-2024-06-30",
+      "group": "quarter_vs_ytd",
+      "query": {
+        "cik": "0001652044",
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "start": "2024-04-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-24",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "27425000000",
+        "filed": "2024-07-24",
+        "accessions": [
+          "0001652044-24-000079"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000079/goog-20240630.htm",
+        "section": "Consolidated statements of income, three-month column",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p36-googq2-OperatingIncome-2024-06-30",
+      "group": "quarter_vs_ytd",
+      "query": {
+        "cik": "0001652044",
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "start": "2024-01-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-24",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "52897000000",
+        "filed": "2024-07-24",
+        "accessions": [
+          "0001652044-24-000079"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000079/goog-20240630.htm",
+        "section": "Consolidated statements of income, six-month column",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p37-googq2-NetIncomeLoss-2024-06-30",
+      "group": "quarter_vs_ytd",
+      "query": {
+        "cik": "0001652044",
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "start": "2024-04-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-24",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "23619000000",
+        "filed": "2024-07-24",
+        "accessions": [
+          "0001652044-24-000079"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000079/goog-20240630.htm",
+        "section": "Consolidated statements of income, three-month column",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p38-googq2-NetIncomeLoss-2024-06-30",
+      "group": "quarter_vs_ytd",
+      "query": {
+        "cik": "0001652044",
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "start": "2024-01-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-24",
+        "filing_family": "quarterly",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "47281000000",
+        "filed": "2024-07-24",
+        "accessions": [
+          "0001652044-24-000079"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000079/goog-20240630.htm",
+        "section": "Consolidated statements of income, six-month column",
+        "scale": "millions of USD multiplied by 1000000"
+      }
+    },
+    {
+      "id": "p39-aapl19-EarningsPerShar-2018-09-29",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0000320193",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2017-10-01",
+        "end": "2018-09-29",
+        "as_of": "2019-10-31",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "11.91",
+        "filed": "2019-10-31",
+        "accessions": [
+          "0000320193-19-000119"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p40-aapl19-EarningsPerShar-2019-09-28",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0000320193",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2018-09-30",
+        "end": "2019-09-28",
+        "as_of": "2019-10-31",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "11.89",
+        "filed": "2019-10-31",
+        "accessions": [
+          "0000320193-19-000119"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p41-aapl20-EarningsPerShar-2018-09-29",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0000320193",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2017-10-01",
+        "end": "2018-09-29",
+        "as_of": "2020-10-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "2.98",
+        "filed": "2020-10-30",
+        "accessions": [
+          "0000320193-20-000096"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p42-aapl20-EarningsPerShar-2019-09-28",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0000320193",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2018-09-30",
+        "end": "2019-09-28",
+        "as_of": "2020-10-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "2.97",
+        "filed": "2020-10-30",
+        "accessions": [
+          "0000320193-20-000096"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p43-aapl20-EarningsPerShar-2020-09-26",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0000320193",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2019-09-29",
+        "end": "2020-09-26",
+        "as_of": "2020-10-30",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "3.28",
+        "filed": "2020-10-30",
+        "accessions": [
+          "0000320193-20-000096"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p44-tsla19-EarningsPerShar-2018-12-31",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0001318605",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2018-01-01",
+        "end": "2018-12-31",
+        "as_of": "2020-02-13",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "-5.72",
+        "filed": "2020-02-13",
+        "accessions": [
+          "0001564590-20-004475"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459020004475/tsla-10k_20191231.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p45-tsla19-EarningsPerShar-2019-12-31",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0001318605",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2019-01-01",
+        "end": "2019-12-31",
+        "as_of": "2020-02-13",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "-4.92",
+        "filed": "2020-02-13",
+        "accessions": [
+          "0001564590-20-004475"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459020004475/tsla-10k_20191231.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p46-tsla20-EarningsPerShar-2018-12-31",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0001318605",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2018-01-01",
+        "end": "2018-12-31",
+        "as_of": "2021-02-08",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "-1.14",
+        "filed": "2021-02-08",
+        "accessions": [
+          "0001564590-21-004599"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p47-tsla20-EarningsPerShar-2019-12-31",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0001318605",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2019-01-01",
+        "end": "2019-12-31",
+        "as_of": "2021-02-08",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "-0.98",
+        "filed": "2021-02-08",
+        "accessions": [
+          "0001564590-21-004599"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p48-tsla20-EarningsPerShar-2020-12-31",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0001318605",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2020-01-01",
+        "end": "2020-12-31",
+        "as_of": "2021-02-08",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "0.64",
+        "filed": "2021-02-08",
+        "accessions": [
+          "0001564590-21-004599"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p49-tsla22-EarningsPerShar-2020-12-31",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0001318605",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2020-01-01",
+        "end": "2020-12-31",
+        "as_of": "2023-01-31",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "0.21",
+        "filed": "2023-01-31",
+        "accessions": [
+          "0000950170-23-001409"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p50-tsla22-EarningsPerShar-2021-12-31",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0001318605",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2021-01-01",
+        "end": "2021-12-31",
+        "as_of": "2023-01-31",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "1.63",
+        "filed": "2023-01-31",
+        "accessions": [
+          "0000950170-23-001409"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p51-tsla22-EarningsPerShar-2022-12-31",
+      "group": "split_vintage_eps",
+      "query": {
+        "cik": "0001318605",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2022-01-01",
+        "end": "2022-12-31",
+        "as_of": "2023-01-31",
+        "filing_family": "annual",
+        "policy": "latest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "3.62",
+        "filed": "2023-01-31",
+        "accessions": [
+          "0000950170-23-001409"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+        "section": "Consolidated statements of operations/income, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p52-aapl19-EarningsPerShar-2019-09-28",
+      "group": "explicit_policy",
+      "query": {
+        "cik": "0000320193",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2018-09-30",
+        "end": "2019-09-28",
+        "as_of": "2023-12-31",
+        "filing_family": "annual",
+        "policy": "earliest"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "11.89",
+        "filed": "2019-10-31",
+        "accessions": [
+          "0000320193-19-000119"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm",
+        "section": "Consolidated statements of operations, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "p53-tsla19-EarningsPerShar-2019-12-31",
+      "group": "explicit_policy",
+      "query": {
+        "cik": "0001318605",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2019-01-01",
+        "end": "2019-12-31",
+        "as_of": "2023-12-31",
+        "filing_family": "annual",
+        "policy": "latest",
+        "accession": "0001564590-20-004475"
+      },
+      "expected": {
+        "status": "answer",
+        "value": "-4.92",
+        "filed": "2020-02-13",
+        "accessions": [
+          "0001564590-20-004475"
+        ]
+      },
+      "gold_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459020004475/tsla-10k_20191231.htm",
+        "section": "Consolidated statements of operations, diluted EPS",
+        "scale": "as reported USD per share"
+      }
+    },
+    {
+      "id": "n-before-filing",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-29",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "not_yet_filed"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-before-period-end",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-06-29",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "not_yet_filed"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-quarter-future",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-10-01",
+        "end": "2023-12-31",
+        "as_of": "2024-01-29",
+        "filing_family": "quarterly"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "not_yet_filed"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-apple-before-original",
+      "group": "abstention",
+      "query": {
+        "cik": "0000320193",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2018-09-30",
+        "end": "2019-09-28",
+        "as_of": "2019-10-30",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "not_yet_filed"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-future-pinned",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-29",
+        "filing_family": "annual",
+        "accession": "0000950170-24-087843"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "not_yet_filed"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-no-accession",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual",
+        "accession": "0000000000-00-000000"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "accession_not_found"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-wrong-period-start",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-07-02",
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "exact_period_not_found"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-wrong-period-end",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-29",
+        "as_of": "2024-07-30",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "exact_period_not_found"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-no-start-duration",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": null,
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "invalid_period_type"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-instant-with-start",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "Assets",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "invalid_period_type"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-unit-mismatch",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD/shares",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "unsupported_unit"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-unknown-concept",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "OperatingProfitFromImaginarySources",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "unknown_concept"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-absent-series",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "series_not_in_snapshot"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-wrong-form-family",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "quarterly"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "filing_family_not_found"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-invalid-cik",
+      "group": "abstention",
+      "query": {
+        "cik": "789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "invalid_query"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-invalid-date",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-31",
+        "as_of": "2024-07-30",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "invalid_date"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-reversed-period",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2024-07-01",
+        "end": "2024-06-30",
+        "as_of": "2024-07-30",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "invalid_period"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-future-cutoff",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "as_of": "2026-12-30",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "beyond_snapshot"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    },
+    {
+      "id": "n-outside-period",
+      "group": "abstention",
+      "query": {
+        "cik": "0000789019",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2024-07-01",
+        "end": "2025-06-30",
+        "as_of": "2025-07-31",
+        "filing_family": "annual"
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "outside_period_coverage"
+      },
+      "gold_source": {
+        "rule": "Controlled query contract / bounded snapshot coverage; not an external financial statement assertion."
+      }
+    }
+  ]
+}
