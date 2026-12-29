@@ -1,0 +1,7 @@
+{
+  "facts": 42,
+  "cases": 64,
+  "answer_expected": 48,
+  "abstain_expected": 16,
+  "passed": 64
+}

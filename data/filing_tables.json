@@ -1,0 +1,156 @@
+[
+  {
+    "issuer": "Microsoft",
+    "cik": "0000789019",
+    "accession": "0000950170-24-087843",
+    "source": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+    "statement": "Part II, Item 8, Income Statements",
+    "columns": [
+      "2024-06-30",
+      "2023-06-30",
+      "2022-06-30"
+    ],
+    "rows": [
+      {
+        "metric": "revenue",
+        "unit": "USD million",
+        "values": [
+          "245122",
+          "211915",
+          "198270"
+        ]
+      },
+      {
+        "metric": "cost_of_revenue",
+        "unit": "USD million",
+        "values": [
+          "74114",
+          "65863",
+          "62650"
+        ]
+      },
+      {
+        "metric": "research_and_development",
+        "unit": "USD million",
+        "values": [
+          "29510",
+          "27195",
+          "24512"
+        ]
+      },
+      {
+        "metric": "operating_income",
+        "unit": "USD million",
+        "values": [
+          "109433",
+          "88523",
+          "83383"
+        ]
+      },
+      {
+        "metric": "income_tax_expense",
+        "unit": "USD million",
+        "values": [
+          "19651",
+          "16950",
+          "10978"
+        ]
+      },
+      {
+        "metric": "net_income",
+        "unit": "USD million",
+        "values": [
+          "88136",
+          "72361",
+          "72738"
+        ]
+      },
+      {
+        "metric": "diluted_eps",
+        "unit": "USD/share",
+        "values": [
+          "11.80",
+          "9.68",
+          "9.65"
+        ]
+      }
+    ]
+  },
+  {
+    "issuer": "Alphabet",
+    "cik": "0001652044",
+    "accession": "0001652044-25-000014",
+    "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+    "statement": "Part II, Item 8, Consolidated Statements of Income",
+    "columns": [
+      "2022-12-31",
+      "2023-12-31",
+      "2024-12-31"
+    ],
+    "rows": [
+      {
+        "metric": "revenue",
+        "unit": "USD million",
+        "values": [
+          "282836",
+          "307394",
+          "350018"
+        ]
+      },
+      {
+        "metric": "cost_of_revenue",
+        "unit": "USD million",
+        "values": [
+          "126203",
+          "133332",
+          "146306"
+        ]
+      },
+      {
+        "metric": "research_and_development",
+        "unit": "USD million",
+        "values": [
+          "39500",
+          "45427",
+          "49326"
+        ]
+      },
+      {
+        "metric": "operating_income",
+        "unit": "USD million",
+        "values": [
+          "74842",
+          "84293",
+          "112390"
+        ]
+      },
+      {
+        "metric": "income_tax_expense",
+        "unit": "USD million",
+        "values": [
+          "11356",
+          "11922",
+          "19697"
+        ]
+      },
+      {
+        "metric": "net_income",
+        "unit": "USD million",
+        "values": [
+          "59972",
+          "73795",
+          "100118"
+        ]
+      },
+      {
+        "metric": "diluted_eps",
+        "unit": "USD/share",
+        "values": [
+          "4.56",
+          "5.80",
+          "8.04"
+        ]
+      }
+    ]
+  }
+]

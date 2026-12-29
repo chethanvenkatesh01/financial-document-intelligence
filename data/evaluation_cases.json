@@ -1,0 +1,690 @@
+[
+  {
+    "id": "direct-1",
+    "question": "Microsoft revenue in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2024,
+      "metric": "revenue",
+      "value": "245122",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-2",
+    "question": "Microsoft revenue in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2023,
+      "metric": "revenue",
+      "value": "211915",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-3",
+    "question": "Microsoft revenue in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2022,
+      "metric": "revenue",
+      "value": "198270",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-4",
+    "question": "Microsoft cost of revenue in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2024,
+      "metric": "cost_of_revenue",
+      "value": "74114",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-5",
+    "question": "Microsoft cost of revenue in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2023,
+      "metric": "cost_of_revenue",
+      "value": "65863",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-6",
+    "question": "Microsoft cost of revenue in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2022,
+      "metric": "cost_of_revenue",
+      "value": "62650",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-7",
+    "question": "Microsoft R&D in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2024,
+      "metric": "research_and_development",
+      "value": "29510",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-8",
+    "question": "Microsoft R&D in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2023,
+      "metric": "research_and_development",
+      "value": "27195",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-9",
+    "question": "Microsoft R&D in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2022,
+      "metric": "research_and_development",
+      "value": "24512",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-10",
+    "question": "Microsoft operating income in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2024,
+      "metric": "operating_income",
+      "value": "109433",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-11",
+    "question": "Microsoft operating income in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2023,
+      "metric": "operating_income",
+      "value": "88523",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-12",
+    "question": "Microsoft operating income in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2022,
+      "metric": "operating_income",
+      "value": "83383",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-13",
+    "question": "Microsoft income tax expense in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2024,
+      "metric": "income_tax_expense",
+      "value": "19651",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-14",
+    "question": "Microsoft income tax expense in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2023,
+      "metric": "income_tax_expense",
+      "value": "16950",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-15",
+    "question": "Microsoft income tax expense in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2022,
+      "metric": "income_tax_expense",
+      "value": "10978",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-16",
+    "question": "Microsoft net income in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2024,
+      "metric": "net_income",
+      "value": "88136",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-17",
+    "question": "Microsoft net income in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2023,
+      "metric": "net_income",
+      "value": "72361",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-18",
+    "question": "Microsoft net income in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2022,
+      "metric": "net_income",
+      "value": "72738",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-19",
+    "question": "Microsoft diluted EPS in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2024,
+      "metric": "diluted_eps",
+      "value": "11.80",
+      "unit": "USD/share"
+    }
+  },
+  {
+    "id": "direct-20",
+    "question": "Microsoft diluted EPS in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2023,
+      "metric": "diluted_eps",
+      "value": "9.68",
+      "unit": "USD/share"
+    }
+  },
+  {
+    "id": "direct-21",
+    "question": "Microsoft diluted EPS in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2022,
+      "metric": "diluted_eps",
+      "value": "9.65",
+      "unit": "USD/share"
+    }
+  },
+  {
+    "id": "direct-22",
+    "question": "Alphabet revenue in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2022,
+      "metric": "revenue",
+      "value": "282836",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-23",
+    "question": "Alphabet revenue in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2023,
+      "metric": "revenue",
+      "value": "307394",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-24",
+    "question": "Alphabet revenue in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2024,
+      "metric": "revenue",
+      "value": "350018",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-25",
+    "question": "Alphabet cost of revenue in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2022,
+      "metric": "cost_of_revenue",
+      "value": "126203",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-26",
+    "question": "Alphabet cost of revenue in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2023,
+      "metric": "cost_of_revenue",
+      "value": "133332",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-27",
+    "question": "Alphabet cost of revenue in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2024,
+      "metric": "cost_of_revenue",
+      "value": "146306",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-28",
+    "question": "Alphabet R&D in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2022,
+      "metric": "research_and_development",
+      "value": "39500",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-29",
+    "question": "Alphabet R&D in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2023,
+      "metric": "research_and_development",
+      "value": "45427",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-30",
+    "question": "Alphabet R&D in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2024,
+      "metric": "research_and_development",
+      "value": "49326",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-31",
+    "question": "Alphabet operating income in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2022,
+      "metric": "operating_income",
+      "value": "74842",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-32",
+    "question": "Alphabet operating income in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2023,
+      "metric": "operating_income",
+      "value": "84293",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-33",
+    "question": "Alphabet operating income in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2024,
+      "metric": "operating_income",
+      "value": "112390",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-34",
+    "question": "Alphabet income tax expense in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2022,
+      "metric": "income_tax_expense",
+      "value": "11356",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-35",
+    "question": "Alphabet income tax expense in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2023,
+      "metric": "income_tax_expense",
+      "value": "11922",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-36",
+    "question": "Alphabet income tax expense in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2024,
+      "metric": "income_tax_expense",
+      "value": "19697",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-37",
+    "question": "Alphabet net income in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2022,
+      "metric": "net_income",
+      "value": "59972",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-38",
+    "question": "Alphabet net income in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2023,
+      "metric": "net_income",
+      "value": "73795",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-39",
+    "question": "Alphabet net income in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2024,
+      "metric": "net_income",
+      "value": "100118",
+      "unit": "USD million"
+    }
+  },
+  {
+    "id": "direct-40",
+    "question": "Alphabet diluted EPS in FY2022",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2022,
+      "metric": "diluted_eps",
+      "value": "4.56",
+      "unit": "USD/share"
+    }
+  },
+  {
+    "id": "direct-41",
+    "question": "Alphabet diluted EPS in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2023,
+      "metric": "diluted_eps",
+      "value": "5.80",
+      "unit": "USD/share"
+    }
+  },
+  {
+    "id": "direct-42",
+    "question": "Alphabet diluted EPS in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2024,
+      "metric": "diluted_eps",
+      "value": "8.04",
+      "unit": "USD/share"
+    }
+  },
+  {
+    "id": "special-43",
+    "question": "What was Microsoft's revenue in FY2024 in USD billion?",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2024,
+      "metric": "revenue",
+      "value": "245.122",
+      "unit": "USD billion"
+    }
+  },
+  {
+    "id": "special-44",
+    "question": "Show GOOG net income in FY2023 in USD",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2023,
+      "metric": "net_income",
+      "value": "73795000000",
+      "unit": "USD"
+    }
+  },
+  {
+    "id": "special-45",
+    "question": "Microsoft operating margin in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2024,
+      "metric": "operating_margin",
+      "value": "44.64",
+      "unit": "percent"
+    }
+  },
+  {
+    "id": "special-46",
+    "question": "Alphabet operating margin in FY2024 in percent",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2024,
+      "metric": "operating_margin",
+      "value": "32.11",
+      "unit": "percent"
+    }
+  },
+  {
+    "id": "special-47",
+    "question": "MSFT revenue growth in FY2024",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Microsoft",
+      "fiscal_year": 2024,
+      "metric": "revenue_growth",
+      "value": "15.67",
+      "unit": "percent"
+    }
+  },
+  {
+    "id": "special-48",
+    "question": "GOOGL revenue growth in FY2023",
+    "expected": {
+      "status": "ANSWERED",
+      "issuer": "Alphabet",
+      "fiscal_year": 2023,
+      "metric": "revenue_growth",
+      "value": "8.68",
+      "unit": "percent"
+    }
+  },
+  {
+    "id": "abstain-49",
+    "question": "Apple revenue in FY2024",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-50",
+    "question": "Microsoft and Alphabet revenue in FY2024",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-51",
+    "question": "Microsoft revenue in FY2025",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-52",
+    "question": "Microsoft revenue in FY2021",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-53",
+    "question": "Microsoft operating margin in FY2024 in USD",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-54",
+    "question": "Alphabet diluted EPS in FY2024 in USD million",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-55",
+    "question": "Microsoft revenue growth in FY2022",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-56",
+    "question": "Microsoft revenue in FY2024 in INR",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-57",
+    "question": "Microsoft latest revenue",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-58",
+    "question": "Alphabet EPS in FY2024",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-59",
+    "question": "Microsoft revenue and net income in FY2024",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-60",
+    "question": "Microsoft FY2024 Q4 revenue",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-61",
+    "question": "Microsoft revenue in FY2023 or FY2024",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-62",
+    "question": "Microsoft revenue in FY2024 in USD per share",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-63",
+    "question": "Alphabet total assets in FY2024",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  },
+  {
+    "id": "abstain-64",
+    "question": "Give me investment advice about Microsoft",
+    "expected": {
+      "status": "ABSTAIN"
+    }
+  }
+]
