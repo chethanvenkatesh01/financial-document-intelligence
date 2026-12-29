@@ -15,3 +15,5 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - run: python -m unittest -v
       - run: python -c "import filings,json; r=filings.run(); r.pop('rows'); assert r == json.load(open('summary.json'))"
+      - run: python sec_vintage.py verify
+      - run: sha256sum -c SEC_VINTAGES.sha256

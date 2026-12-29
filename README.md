@@ -1,5 +1,31 @@
 # Financial Document Intelligence
 
+## Experiment 02 — SEC facts as filed
+
+**Exact-period, filed-date-aware retrieval across 965 real SEC XBRL companyconcept records.**
+
+This second experiment addresses temporal leakage and quarter-versus-year-to-date ambiguity using a frozen public API snapshot of four issuers (Microsoft, Alphabet, Apple and Tesla), five concepts and two unit types. It uses the formal SEC filing date, explicit period start/end and units, exact Decimal arithmetic, accession evidence and abstention—not arbitrary document parsing or language-model inference.
+
+| Designed regression study | Exact cases (72) | Future evidence | Wrong-period evidence |
+|---|---:|---:|---:|
+| Strict resolver | 72 | 0 | 0 |
+| No as-of filter | 34 | 38 | 0 |
+| End-date-only comparator | 65 | 0 | 7 |
+
+The 72 cases are an authored regression set: 53 primary-filing-derived positive labels across nine filings and 19 explicit contract checks. The two alternative methods are deliberately unsafe guardrail ablations, not model performance benchmarks. The API snapshot is retrospective and date-resolution only; it does not establish exact historical market-time availability. No proprietary information, paid API or GPU is required.
+
+```bash
+python -m unittest -v
+python sec_vintage.py evaluate
+python sec_vintage.py verify
+```
+
+[Read the study protocol, primary-source provenance, results and limitations](RESEARCH_SEC_VINTAGES.md) · [Frozen API excerpt](data/sec_companyconcept_2018_2024.json) · [Gold cases](data/sec_vintage_gold.json) · [Full case-level evaluation](results/sec_vintage_evaluation.json)
+
+---
+
+## Experiment 01 — exact historical financial facts
+
 **Experiment 01 — Exact historical financial facts, explicit units and traceable citations**
 
 A small deterministic question-answering study over normalized numeric tables sourced from two public SEC annual filings. It focuses on an important failure mode: reporting the right-looking number for the wrong company, fiscal period, metric, or unit.
